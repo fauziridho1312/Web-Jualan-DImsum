@@ -1,0 +1,6 @@
+{
+  "name": "Kedai Dimsum Harum",
+  "description": "Aplikasi web e-commerce penjualan dimsum artisan, frozen food, saus, minuman, dan manajemen toko admin terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
